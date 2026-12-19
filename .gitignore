@@ -1,0 +1,14 @@
+data/raw/
+data/processed/
+outputs/
+
+*.dta
+*.zip
+*.log
+*.smcl
+*.gph
+*.stswp
+
+.DS_Store
+Thumbs.db
+.vscode/
